@@ -67,4 +67,6 @@ détection limitée aux attaques connues. Détails dans le rapport.
 - G. Engelen, V. Rimmer, W. Joosen, « Troubleshooting an Intrusion Detection Dataset: the CICIDS2017 Case
   Study », IEEE Security and Privacy Workshops (SPW), 2021.
 - Documentation scikit-learn : https://scikit-learn.org
+- La structure du code et la rédaction ont été réalisées avec l'aide d'un assistant IA (Claude, Anthropic),
+  puis relues, exécutées et vérifiées par le binôme.
 
